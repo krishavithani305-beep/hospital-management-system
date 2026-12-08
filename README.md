@@ -1,2 +1,1 @@
-# hospital-management-system
-Hospital Management System GitHub Practical
+Hospital Management Project - Version Two
